@@ -1,0 +1,10 @@
+runs/
+reports/
+logs/
+parameters/r_qsp_v3/anchor_v3.json*
+*.rds
+.Rhistory
+rxode2/
+
+# Maddah and Hallow (2022) files: downloaded by the user from the article, not redistributed (see README)
+sources/maddah2022/original/*.R

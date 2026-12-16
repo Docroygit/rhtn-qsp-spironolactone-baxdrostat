@@ -1,0 +1,14 @@
+# Ubaid-Girioli S et al. J Clin Hypertens 2009;11(5):245-252 (PMID 19534021), Table II. Mean (SD). PDF: Evidence/JCH-11-245.pdf
+# Spironolactone 25 mg/day added for 6 months to resistant (RH, n=39) and controlled (CH, n=32) hypertension; normotensive controls (CONT, n=37) had placebo.
+# All hypertensive patients on ACE inhibitor and/or ARB plus a diuretic for at least 6 months. No placebo group among the hypertensive patients.
+# Doses of other drugs were reduced in 33% of RH and 28% of CH after spironolactone (number of drugs unchanged). Adherence before the protocol 85%.
+# Sampling 8 am, fasting, supine 8 h then 1 h upright. Pressure is given in figures only. PAC unit printed as ng/mL in the table.
+# Source text: reports/r_qsp_v4/source_reading/ubaid_girioli2009.txt
+variable,unit,RH_pre,RH_pre_sd,RH_post,RH_post_sd,CH_pre,CH_pre_sd,CH_post,CH_post_sd,CONT_pre,CONT_pre_sd,CONT_post,CONT_post_sd
+plasma_renin_activity,ng/mL/h,5.1,7.1,5.0,9.4,4.6,8.1,4.7,3.7,1.7,0.9,2.1,1.5
+plasma_aldosterone,as printed,15.4,8.2,19.2,9.0,16.8,5.4,22.3,12.6,15.4,6.9,15.2,6.7
+serum_sodium,mEq/L,140.5,2.6,139.9,3.4,140.9,1.7,140.4,2.0,140.5,1.2,140.5,1.1
+serum_potassium,mEq/L,4.2,0.4,4.4,0.5,4.1,0.3,4.3,0.4,4.2,0.3,4.2,0.2
+urinary_sodium,mEq/24h,218.2,117.9,239.0,126.6,192.9,76.5,200.6,81.6,159.6,42.4,155.9,44.2
+urinary_potassium,mEq/24h,47.0,21.9,48.9,16.9,46.2,17.7,47.4,17.5,44.5,13.1,42.7,12.7
+aldosterone_renin_ratio,,13.2,15.3,15.0,22.4,8.6,6.5,10.3,21.0,10.7,5.6,8.6,3.6

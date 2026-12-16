@@ -1,0 +1,24 @@
+# Pimenta E et al. Hypertension 2009;54:475-481 (PMID 19620517), Tables 1 and 2. n = 12, crossover, one week per diet.
+# All patients on hydrochlorothiazide 25 mg and an ACE inhibitor or ARB; 3.4 medications on average. Mean (SD) unless stated.
+# PRA is median (interquartile range) because of one outlier. Source text: reports/r_qsp_v4/source_reading/pimenta2009.txt
+variable,unit,baseline,baseline_sd,high_salt,high_salt_sd,low_salt,low_salt_sd
+weight,kg,,,91.5,16.4,90.1,15.4
+serum_potassium,mmol/L,3.8,0.4,3.8,0.3,4.1,0.5
+serum_creatinine,mg/dL,1.0,0.3,1.0,0.2,1.0,0.2
+BNP,pg/mL,36.7,30.6,37.9,31.9,13.4,10.8
+plasma_aldosterone,ng/dL,10.2,5.6,10.8,4.9,14.4,9.1
+plasma_renin_activity,ng/mL/h,1.1,0.8,0.6,0.7,2.7,15.2
+urinary_aldosterone,ug/24h,11.7,3.9,11.7,5.1,16.5,7.9
+urinary_sodium,mmol/24h,194.7,68.6,252.2,64.6,46.1,26.8
+urinary_potassium,mmol/24h,,,53.2,17.8,66.0,26.4
+creatinine_clearance,mL/min,132.8,36.0,117.5,33.5,95.3,29.7
+augmentation_index,%,,,29.7,16.5,26.6,12.9
+pulse_wave_velocity,m/s,,,10.0,2.6,9.2,1.8
+office_systolic,mmHg,145.8,10.8,145.6,15.1,122.8,14.0
+office_diastolic,mmHg,83.9,11.2,84.0,12.1,74.9,12.5
+daytime_systolic,mmHg,,,152.3,13.3,131.2,14.2
+daytime_diastolic,mmHg,,,84.5,6.5,75.4,9.1
+nighttime_systolic,mmHg,,,146.8,20.2,126.7,11.7
+nighttime_diastolic,mmHg,,,76.9,8.3,67.3,4.5
+systolic_24h,mmHg,,,150.3,15.1,130.0,11.6
+diastolic_24h,mmHg,,,82.1,6.7,72.8,6.9

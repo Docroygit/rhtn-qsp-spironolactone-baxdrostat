@@ -1,0 +1,25 @@
+# Gaddam KK et al. Arch Intern Med 2008;168(11):1159-1164 (PMID 18541823), Table 1. Mean (SE).
+# 279 patients with resistant hypertension (uncontrolled on 3 or more agents) and 53 controls (normotensive, or hypertension controlled on 2 or fewer agents).
+# Seated early-morning samples on usual medication and a routine diet; spironolactone, amiloride and eplerenone stopped at least 6 weeks before.
+# Text, same page: renin activity below 1.0 ng/mL/h in 60% of patients and 40% of controls. Patients: thiazide 84.9%, calcium-channel blocker 76.3%,
+# beta-blocker 71.0%, ACE inhibitor 57.3%, ARB 51.6%, alpha-blocker 10.0%, other agents 44.4%.
+# Source text: reports/r_qsp_v4/source_reading/gaddam2008.txt
+variable,unit,patients_mean,patients_se,controls_mean,controls_se
+n,,279,,53,
+male,percent,48.3,,54.7,
+black,percent,47.3,,28.3,
+age,years,54,0.7,50,1.4
+bmi,kg/m2,33.0,0.4,33.9,0.9
+clinic_systolic,mmHg,146,1.2,125,1.4
+clinic_diastolic,mmHg,86,0.9,79,1.0
+bp_medications,count,4.1,0.07,0.5,0.10
+serum_potassium,mmol/L,3.9,0.03,4.3,0.06
+plasma_aldosterone,ng/dL,13.0,0.5,8.4,0.7
+plasma_renin_activity,ng/mL/h,2.3,0.2,3.8,0.9
+aldosterone_renin_ratio,,22,1.7,6,0.7
+urinary_aldosterone,ug/24h,13.0,0.6,9.7,0.9
+urinary_cortisol,ug/24h,91.2,3.7,97.4,5.4
+urinary_sodium,mmol/24h,187,5.2,181,14.1
+urinary_potassium,mmol/24h,64,2.1,66,3.1
+BNP,pg/mL,37.2,3.1,22.5,3.4
+ANP,pg/mL,95.9,5.8,54.8,4.9

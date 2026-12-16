@@ -1,0 +1,24 @@
+# Williams B et al. Lancet Diabetes Endocrinol 2018;6:464-475, Appendix Table 3 (unadjusted means, 95% CI).
+# Source text: reports/baseline_c4/source_reading/Pathway-2 mechanism substudies supplementary.txt
+# panel 6wk = amiloride 10 mg and spironolactone 25 mg at week 6; avg = average of weeks 6 and 12. abs = absolute, chg = change from baseline.
+panel,variable,n,amiloride,amiloride_lo,amiloride_hi,placebo,placebo_lo,placebo_hi,spironolactone,spironolactone_lo,spironolactone_hi
+6wk_abs,SBP,143,137.8,135.6,139.9,148.1,145.9,150.3,139.8,137.6,142.0
+6wk_abs,DBP,143,81.6,80.4,82.8,85.5,84.2,86.8,82.5,81.2,83.7
+6wk_abs,Na,132,138.4,138.0,138.8,140.1,139.6,140.5,138.3,137.9,138.8
+6wk_abs,K,132,4.50,4.44,4.57,4.02,3.95,4.08,4.35,4.28,4.42
+6wk_abs,eGFR,65,88.0,83.5,92.5,94.5,89.7,99.3,91.5,86.9,96.1
+6wk_chg,SBP,143,-20.4,-22.5,-18.3,-10.0,-12.3,-7.8,-18.3,-20.5,-16.2
+6wk_chg,DBP,143,-9.4,-10.6,-8.2,-5.5,-6.7,-4.2,-8.5,-9.8,-7.3
+6wk_chg,Na,132,-1.8,-2.2,-1.4,-0.1,-0.5,0.4,-1.8,-2.2,-1.4
+6wk_chg,K,132,0.50,0.43,0.57,0.01,-0.05,0.08,0.35,0.28,0.41
+6wk_chg,eGFR,65,-9.4,-13.9,-4.8,-2.8,-7.6,1.9,-5.8,-10.4,-1.2
+avg_abs,SBP,146,136.0,133.5,138.6,147.3,144.8,149.7,136.5,134.0,138.9
+avg_abs,DBP,146,80.1,78.7,81.6,84.7,83.3,86.1,79.9,78.5,81.2
+avg_abs,Na,137,138.2,137.8,138.7,140.0,139.6,140.4,137.8,137.4,138.3
+avg_abs,K,136,4.49,4.41,4.57,4.02,3.94,4.10,4.44,4.36,4.52
+avg_abs,eGFR,77,85.4,80.4,90.5,94.0,89.1,98.9,88.7,83.9,93.4
+avg_chg,SBP,146,-22.2,-24.7,-19.7,-11.0,-13.4,-8.5,-21.8,-24.2,-19.3
+avg_chg,DBP,146,-10.4,-11.9,-9.0,-5.9,-7.3,-4.5,-10.7,-12.1,-9.3
+avg_chg,Na,137,-2.0,-2.4,-1.5,-0.2,-0.6,0.2,-2.4,-2.8,-1.9
+avg_chg,K,136,0.50,0.42,0.58,0.03,-0.05,0.11,0.45,0.37,0.53
+avg_chg,eGFR,77,-12.7,-17.7,-7.6,-4.1,-9.0,0.8,-9.4,-14.2,-4.7
